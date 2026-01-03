@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Православный Speed Dating</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+<header class="header">
+    <div class="logo"><img src="logo.png" ></div>
+
+    <!-- Меню навигации -->
+    <nav class="menu">
+        <a href="#">Расписание</a>
+        <a href="#">Рестораны</a>
+        <a href="#">Фото</a>
+        <a href="#">Как оплатить</a>
+        <a href="#">Отзывы</a>
+    </nav>
+
+    <!-- Контакты (десктоп) и гамбургер (мобилка) -->
+    <div class="c">
+        <a class="contact-btn" href="#">Свяжитесь со мной</a>
+        <a class="contact" href="contact">+7 495 151-00-25</a>
+
+        <!-- Гамбургер -->
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</header>
+
+
+    <div class="categories">
+        <h1>Главная</h1><p>/</p>
+        <h1>Расписание</h1><p>/</p>
+        <h1>Москва</h1><p>/</p>
+        <h1 class="group">  Старшая группа</h1>
+    </div>
+
+<div class="container">
+
+    <!-- ЛЕВАЯ ВЕРХНЯЯ ЧАСТЬ -->
+    <div class="left-top">
+
+        <h1 class="title">Православный<br>Speed Dating</h1>
+
+        <div class="meta">
+            <div><span class="three">02 января</span> <br> <span class="one"> 🕘Пятница, 20:00</span></div><span class="palka">|</span>
+            <div><span class="three">Ресторан «IL Патио»</span><span class="four">На карте</span><br> <span class="two"> Ⓜ️м. Технопарк, просп. Андропова,1, этаж 1</span></div>
+        </div>
+
+        <div class="slider">
+            <img src="first.png" class="active">
+            <img src="second.png">
+
+            <div class="arrow left">&#8592;</div>
+            <div class="arrow right">&#8594;</div>
+        </div>
+
+    </div>
+
+    <!-- ПРАВАЯ ФОРМА -->
+    <div class="right-form">
+
+        <h3 class="rf-title">Запишитесь в 1 клик!</h3>
+
+        <div class="rf-event">Православный Speed Dating</div>
+        <div class="rf-price">1699 руб.</div>
+
+        <button class="rf-paynow">ПРИ ОПЛАТЕ СЕЙЧАС</button>
+
+        <div class="rf-offers">
+            <div><span>Акция для девушек:</span> <b>1 199 руб.</b></div>
+            <div><span>Акция для мужчин:</span> <b>1 199 руб.</b></div>
+        </div>
+
+        <div class="rf-ages">
+            <label> 👩🏼‍🦰20–40 лет</label>
+            <label> 👱🏼‍♂️25–45 лет</label>
+        </div>
+
+        <div class="rf-places">Осталось 2 места только для девушек</div>
+
+        <form class="rf-form">
+            <input type="text" placeholder="Имя">
+            <input type="text" placeholder="Телефон">
+            <input type="email" placeholder="Email">
+            <input type="number" placeholder="Возраст">
+
+                <div class="rf-gender">
+                    <span>Ваш пол:</span>
+                    <label><input type="radio" name="gender"> Муж.</label>
+                    <label><input type="radio" name="gender"> Жен.</label>
+                </div>
+
+                <p class="rf-info-text">
+    Мы можем попросить у вас документ,<br>
+    подтверждающий возраст.
+</p>
+
+            <button class="rf-submit">Получить приглашение</button>
+
+            <label class="rf-agree">
+                <input type="checkbox">
+                <span>
+                    Я ознакомился и согласен  с 
+                    <a href="#">Политикой конфиденциальности</a>,
+                    <a href="#">Публичной офертой</a> и
+                    <a href="#">Правилами участия в мероприятиях</a>.
+                </span>
+            </label>
+        </form>
+
+
+
+    </div>
+   
+
+
+</div>
+<div class="second">
+    <div class="about">        <!-- INFO BLOCKS -->
+<div class="info-section">
+
+    <!-- О ресторане -->
+    <div class="info-card">
+        <h3 class="info-title">О ресторане</h3>
+        <ul class="info-list">
+            <li >отдельный изолированный зал для участников FastLife</li>
+            <li>5 минут от м. Технопарк</li>
+        </ul>
+    </div>
+
+    <!-- Dress-code -->
+    <div class="info-card">
+        <h3 class="info-title">Dress-code</h3>
+        <p class="info-text">
+            Отсутствие спортивной одежды, пляжных шорт и т.п.<br>
+            Погрузитесь в атмосферу новых знакомств и возможно, именно здесь вы встретите свою <br> судьбу!
+        </p>
+    </div>
+
+
+
+</div>
+
+     <div class="map-card">
+        <h3 class="info-title">Как добраться</h3>
+        <p class="info-text">
+            Выход из м. Технопарк №7. Выйдя из метро поверните направо в сторону парковки, пройдите через
+            него и поверните направо в сторону аллеи. На аллее двигайтесь ко входу в Остров мечты.
+            Пройдите внутрь, двигайтесь по правой стороне до карусели, напротив вход в ресторан.
+            <br><br>
+            Для участия в мероприятии обязательна предварительная запись по телефону +7 (495) 151-00-25
+            или на сайте. Количество мест на каждое мероприятие ограничено.
+        </p>
+
+        <!-- MAP -->
+        <div class="map-box">
+            <img src="map.png" alt="map">
+        </div>
+
+        <div class="map-actions">
+            <p>Построить маршрут:</p>
+            <a href="#" class="map-btn nav"><img src="Group.png" alt="">Яндекс Навигатор</a>
+            <a href="#" class="map-btn map"><img src="nav.png" alt="">Яндекс Карты</a>
+        </div>
+    </div>
+
+    
+<div class="how">
+
+    <h2 class="how-title">Как проходит</h2>
+
+    <div class="how-grid">
+
+        <div class="how-card">
+            <div class="how-num">1</div>
+            <h4 class="how-card-title">Регистрация и первый шаг</h4>
+            <p>
+                Ведущий встречает вас у входа, проверяет документы и билет на мероприятие.
+                Затем вы получаете бейдж с номером и карту симпатий, после вас приглашают занять место за уютным столиком.
+            </p>
+        </div>
+
+        <div class="how-card">
+            <div class="how-num">2</div>
+            <h4 class="how-card-title">Время для общения</h4>
+            <p>
+                Каждый раунд длится около 5 минут для знакомства. Звучит сигнал — мужчины
+                перемещаются к соседним столикам, а девушки остаются на своих местах,
+                готовясь к следующей встрече.
+            </p>
+        </div>
+
+        <div class="how-card">
+            <div class="how-num">3</div>
+            <h4 class="how-card-title">Добро пожаловать на вечеринку свиданий</h4>
+            <p>
+                В течение вечера у вас есть возможность заполнить карту симпатий, отметить
+                тех участников, которые вам понравились, и оставить свои комментарии.
+                Это отличный способ запомнить впечатления о каждом знакомстве!
+            </p>
+        </div>
+
+        <div class="how-card">
+            <div class="how-num">4</div>
+            <h4 class="how-card-title">Подведение итогов</h4>
+            <p>
+                После завершения мероприятия все карты симпатий собираются и анализируются
+                на наличие взаимных интересов. Результаты будут отправлены вам на почту
+                на следующий день — не забудьте проверить!
+            </p>
+        </div>
+
+        <div class="how-card">
+            <div class="how-num">5</div>
+            <h4 class="how-card-title">Обратная связь</h4>
+            <p>
+                Получив результаты, вы можете узнать, что о вас думают другие участники.
+                Для этого заполните форму по ссылке: https://fastlife.su/oplat/review.php
+            </p>
+        </div>
+
+        <div class="how-card">
+            <div class="how-num">6</div>
+            <h4 class="how-card-title">Не упустите шанс</h4>
+            <p>
+                Обязательно свяжитесь с вашей симпатией по номеру телефона,
+                указанному в письме с результатами. Вы уже сделали первый шаг
+                навстречу друг другу — не упустите возможность продолжить общение!
+            </p>
+        </div>
+
+    </div>
+</div>
+</div>
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
